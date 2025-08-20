@@ -1,7 +1,7 @@
 // Pioneer-DDJ-REV1-script.js
 // ****************************************************************************
 // * Mixxx mapping script file for the Pioneer DDJ-REV1.
-// * Authors: Warker, nschloe, dj3730, jusko, tiesjan
+// * Authors: alexandr, Warker, nschloe, dj3730, jusko, tiesjan
 // * Reviewers: Be-ing, Holzhaus
 // * Manual: https://manual.mixxx.org/2.3/en/hardware/controllers/pioneer_ddj_400.html
 // ****************************************************************************
@@ -45,11 +45,19 @@
 var PioneerDDJREV1 = {};
 
 PioneerDDJREV1.lights = {
-    beatFx: {
+    fx1: {
         status: 0x94,
         data1: 0x47,
     },
-    shiftBeatFx: {
+    shiftfx1: {
+        status: 0x94,
+        data1: 0x43,
+    },
+    fx2: {
+        status: 0x94,
+        data1: 0x47,
+    },
+    shiftfx2: {
         status: 0x94,
         data1: 0x43,
     },
@@ -145,7 +153,7 @@ PioneerDDJREV1.quickJumpSize = 32;
 // Used for tempo slider
 PioneerDDJREV1.highResMSB = {
     "[Channel1]": {},
-    "[Channel2]": {}
+    "[Channel2]": {},
 };
 
 PioneerDDJREV1.trackLoadedLED = function (value, group, _control) {
